@@ -1,0 +1,57 @@
+body {
+    background-color: white;
+    margin: 5px;
+    padding: 5px;
+}
+
+header {
+    background-color: gray;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 20px;
+    margin: 5px;
+}
+
+h1, h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+nav {
+    text-align: center;
+    padding: 10px;
+    background-color: gainsboro;
+    margin: 5px;
+}
+
+nav a:hover {
+    color: gray;
+    text-decoration: dashed;
+}
+
+ul {
+    list-style: none;
+    padding: 5px;
+}
+
+ul li {
+    padding: 5px;
+    color: rgb(83, 83, 83);
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 11px;
+    background-color: darkgray;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+section {
+    background-color: gainsboro;
+    border: 1px solid darkgray;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 5px;
+    width: 85%;
+    font-family: Arial, Helvetica, sans-serif;
+}
